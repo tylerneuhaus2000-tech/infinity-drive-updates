@@ -1,7 +1,17 @@
 {
-  "version": "1.0.5",
-  "date": "4.12.2026",
+  "version": "1.0.6",
+  "date": "5.12.2026",
   "notes": [
+    {
+      "version": "1.0.6",
+      "title": "Version 1.0.6 – Neuer Tacho",
+      "date": "05.12.2026",
+      "items": [
+        "Neuer Tacho unten rechts mit Geschwindigkeit, Gang, Drehzahl, Blinker, Tempomat und Assistenzsystemen",
+        "In der Cockpit-Kamera (Taste 4) wird der Tacho zu einem aufgeräumten Head-up-Display",
+        "Blinker: Taste Z links, Taste X rechts, beide zusammen Warnblinker; schalten sich nach der Kurve von selbst ab"
+      ]
+    },
     {
       "version": "1.0.5",
       "title": "Version 1.0.5 – Neuer Ladescreen und Menü",
@@ -56,9 +66,9 @@
     }
   ],
   "bundle": {
-    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.5/game-1.0.5.zip",
-    "size": 19334025,
-    "sha256": "6549776b1a7a07463a3e6f2d0ffc35222ef86bb4ed0884df3e0189a05a3d38d2"
+    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.6/game-1.0.6.zip",
+    "size": 19336647,
+    "sha256": "8be6dc2297d153c6d83e8e4df107b8498430277af701098f02e957c49ccb36d1"
   },
   "launcher": {
     "version": "1.2.4",
