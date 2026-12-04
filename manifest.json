@@ -1,19 +1,32 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "4.12.2026",
   "notes": [
     {
-      "version": "1.0.0",
-      "title": "Version 1.0.0",
-      "date": "4.12.2026",
+      "version": "1.0.1",
+      "title": "Version 1.0.1",
+      "date": "04.12.2026",
       "items": [
-        "Verbesserungen"
+        "Fenstertitel ist jetzt Infinity Drive",
+        "Spielstand-Daten tragen jetzt den Namen Infinity Drive (ein früherer Spielstand startet dabei neu)"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "title": "Version 1.0.0 – Erster Release",
+      "date": "04.12.2026",
+      "items": [
+        "Hillbomb-Karte und Texturen mit eigenem Titel, HUD und Minimap",
+        "16 echte Autos mit Garage (G), Freischaltung per Kilometer, Lack wählbar",
+        "Strafpunkte (0,1 pro Verstoß, x/12), Blitzer, Polizei-Verfolgung und 30 s Fahrverbot",
+        "Auto-Grafik hebt die Auflösung selbst an; Neo-Profil für wenig RAM",
+        "Start mit 10.000 €"
       ]
     }
   ],
   "bundle": {
-    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.0/game-1.0.0.zip",
-    "size": 3607529,
-    "sha256": "bfca27c32fdc92af19f5c4c5bd1339d29b45ba8ab633fa331efbc8dc42636fb2"
+    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.1/game-1.0.1.zip",
+    "size": 3604565,
+    "sha256": "ed70ad711dc885eade5e36b3b2cd3ce0714cc72fdd7fc23288245f51477ee2fd"
   }
 }
