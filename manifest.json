@@ -61,9 +61,9 @@
     "sha256": "6549776b1a7a07463a3e6f2d0ffc35222ef86bb4ed0884df3e0189a05a3d38d2"
   },
   "launcher": {
-    "version": "1.2.2",
-    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/launcher-v1.2.2/app-1.2.2.asar",
-    "size": 602761,
-    "sha256": "589b6d8bb8c20d58e69f2b43b04ded4fa3c8da2efa0b0cd0d9a12d842f27e6c7"
+    "version": "1.2.4",
+    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/launcher-v1.2.4/app-1.2.4.asar",
+    "size": 602932,
+    "sha256": "64451eccfc2b2a2f34995c307b6aafd3a618b36c19a92c373f01f15d8a475f90"
   }
 }
