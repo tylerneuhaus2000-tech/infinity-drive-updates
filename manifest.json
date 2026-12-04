@@ -1,7 +1,28 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.3",
   "date": "4.12.2026",
   "notes": [
+    {
+      "version": "1.0.3",
+      "title": "Version 1.0.3 – Garage und Autopilot",
+      "date": "04.12.2026",
+      "items": [
+        "Neue Garage (Taste G) mit 3D-Ansicht: Auto drehen mit der Maus, zoomen mit dem Mausrad",
+        "Autos schaltest du per Kilometer frei, kaufst sie dann mit Geld (ca. 150 € pro gefahrenem km)",
+        "Konfigurator: Lack mit Farbwähler und Finish, Leistungsstufen, Antrieb (Front, Heck, Allrad), Reifen",
+        "Assistenzsysteme: Tempomat (Taste V), Notbremsassistent und als Premium der Autopilot (Taste B)"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "title": "Version 1.0.2 – Autos mit Innenraum",
+      "date": "04.12.2026",
+      "items": [
+        "Alle Autos haben jetzt ihren originalen Innenraum aus dem Modell, sichtbar in der Cockpit-Kamera (Taste 4)",
+        "Auto-Qualität in drei Stufen (niedrig, mittel, hoch), die Auto-Grafik wählt sie automatisch passend zur Leistung",
+        "Cockpit-Kamera sitzt jetzt am Fahrerplatz des jeweiligen Autos"
+      ]
+    },
     {
       "version": "1.0.1",
       "title": "Version 1.0.1",
@@ -25,8 +46,8 @@
     }
   ],
   "bundle": {
-    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.1/game-1.0.1.zip",
-    "size": 3604565,
-    "sha256": "ed70ad711dc885eade5e36b3b2cd3ce0714cc72fdd7fc23288245f51477ee2fd"
+    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.3/game-1.0.3.zip",
+    "size": 19334492,
+    "sha256": "4acb52db5ed38e14b6bf604b1c3e6611d013cf2722c420f2a0e1473f1b0b26c6"
   }
 }
