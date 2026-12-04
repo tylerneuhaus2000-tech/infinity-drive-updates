@@ -1,13 +1,14 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "date": "4.12.2026",
   "notes": [
     {
-      "version": "1.0.4",
-      "title": "Version 1.0.4 – Neuer Ladescreen",
+      "version": "1.0.5",
+      "title": "Version 1.0.5 – Neuer Ladescreen und Menü",
       "date": "04.12.2026",
       "items": [
-        "Neuer Ladescreen im Infinity-Drive-Stil statt Hillbomb",
+        "Neuer Ladescreen im Infinity-Drive-Stil",
+        "Pausenmenü und alle sichtbaren Schriftzüge heißen jetzt Infinity Drive statt Hillbomb",
         "Ladefortschritt auf Deutsch"
       ]
     },
@@ -55,9 +56,9 @@
     }
   ],
   "bundle": {
-    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.4/game-1.0.4.zip",
-    "size": 19334030,
-    "sha256": "88e25dc49ea016523937cbbced7a162ca4ea6931666ccaa81f2494bd29e9cb28"
+    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.0.5/game-1.0.5.zip",
+    "size": 19334025,
+    "sha256": "6549776b1a7a07463a3e6f2d0ffc35222ef86bb4ed0884df3e0189a05a3d38d2"
   },
   "launcher": {
     "version": "1.2.1",
