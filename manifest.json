@@ -1,22 +1,21 @@
 {
-  "version": "1.1.2",
-  "date": "7.12.2026",
+  "version": "1.1.4",
+  "date": "8.12.2026",
   "notes": [
     {
-      "version": "1.1.2",
-      "title": "Version 1.1.2 – Dächer & Qualität",
-      "date": "05.12.2026",
+      "version": "1.1.4",
+      "title": "Version 1.1.4 – San Francisco als Standard",
+      "date": "08.12.2026",
       "items": [
-        "Schrägdächer (Sattel-/Walmdach) für die meisten Wohnhäuser statt Flachdach-Klötzen",
-        "Apple-Chips werden nicht mehr automatisch auf niedrigste Grafik gestellt (mittlere Stufe)",
-        "Qualität per Adresse testbar: ?q=low / medium / high"
+        "San Francisco ist wieder die Standardkarte (Köln im Menü wählbar)",
+        "Audi A3 heißt wieder VW Golf"
       ]
     }
   ],
   "bundle": {
-    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.1.2/game-1.1.2.zip",
-    "size": 50267091,
-    "sha256": "80f5dd37f0c11b2a3d86bf504578a4a08426636bead19ee0548ad42c262dd243"
+    "url": "https://github.com/tylerneuhaus2000-tech/infinity-drive-updates/releases/download/v1.1.4/game-1.1.4.zip",
+    "size": 50267895,
+    "sha256": "a889ba9bc1206192d6ee8f775ff007b320807df5da81e10075e8376472d04f7a"
   },
   "launcher": {
     "version": "1.2.4",
